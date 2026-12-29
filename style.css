@@ -1,0 +1,61 @@
+body{
+    background-image: url(https://png.pngtree.com/background/20250103/original/pngtree-christmas-banner-with-happy-new-year-festive-for-celebrations-picture-image_15821459.jpg);
+    background-size: cover;
+}
+h1{
+    margin: 0;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 80px;
+    position: relative;
+
+}
+.box{
+    background-color: rgba(255, 0, 0, 0.514);
+    width: 350px;
+    height: 400px;
+    border-radius: 20%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.userName{
+    width: 300px;
+    height: 30px;
+    background-color: azure;
+    border-radius: 15px;
+}
+.userSurname{
+    width: 300px;
+    height: 30px;
+    background-color: azure;
+    border-radius: 15px;
+}
+.btn{
+    background-color: blueviolet;
+    border-radius: 10px;
+    width: 300px;
+    height: 50px;
+}
+.box-2{
+    background-color: rgba(44, 163, 4, 0.834);
+    width: 350px;
+    /* height: 250px; */
+    border-radius: 20%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    top: -420px;
+    position: absolute;
+    transition: 1s;
+    color: aliceblue;
+}
